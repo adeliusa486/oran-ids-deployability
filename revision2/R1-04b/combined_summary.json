@@ -1,0 +1,13 @@
+{
+  "RCombTreeCleanMin": "0.48",
+  "RCombTreeCleanMax": "0.55",
+  "RCombBestClean": "0.81",
+  "RCombBestModel": "MLP",
+  "RCombMLPClean": "0.81",
+  "RCombBestSameFilesOne": "0.82",
+  "RCombFPRMin": "0.20",
+  "RCombFPRMax": "0.98",
+  "RCombDomAccMin": "0.317",
+  "RCombDomAccMax": "0.629",
+  "RCombESSmin": "100"
+}

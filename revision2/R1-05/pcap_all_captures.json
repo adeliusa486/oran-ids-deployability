@@ -1,0 +1,20 @@
+{
+  "captures": 20,
+  "frames": 6298626,
+  "ipv4": 6298299,
+  "eth14": 5968039,
+  "vlan18": 161397,
+  "pad": 7962,
+  "other": 160901,
+  "vlan_tagged": 166094,
+  "gtpu_left": 1073,
+  "iplen22": 153634,
+  "share_eth14": 0.9475636199551657,
+  "share_vlan18": 0.025625490310955387,
+  "share_pad": 0.001264150844537549,
+  "share_other": 0.02554673888934139,
+  "share_iplen22": 0.024392935298879904,
+  "per_file_share_eth14_min": 0.7175860817493082,
+  "per_file_share_eth14_max": 0.9991529387388842,
+  "per_file_share_vlan_max": 0.1564634297777226
+}
