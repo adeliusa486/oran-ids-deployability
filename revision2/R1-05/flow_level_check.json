@@ -1,0 +1,50 @@
+{
+  "argus_link_bytes": 14,
+  "eth_bytes": 14,
+  "gtpu_overhead": 44,
+  "d_b_files": 20,
+  "d_b_flows_checked": 1179566,
+  "d_b_below_ip_min": 0,
+  "d_b_min_corrected_by_proto": {
+    "icmp": 28.0,
+    "tcp": 40.0,
+    "udp": 28.0
+  },
+  "d_b_files_where_min_equals_ip_min": {
+    "icmp": 8,
+    "tcp": 19,
+    "udp": 4
+  },
+  "d_b_files_with_proto": {
+    "icmp": 16,
+    "tcp": 20,
+    "udp": 20
+  },
+  "d_c_flows": 39425,
+  "d_c_tunneled_flows": 3530,
+  "d_c_below_ip_min": 0,
+  "d_c_min_corrected": {
+    "icmp_tun0": 28.0,
+    "icmp_tun1": 28.0,
+    "tcp_tun0": 40.0,
+    "tcp_tun1": 40.0,
+    "udp_tun0": 44.0,
+    "udp_tun1": 57.0
+  },
+  "d_c_min_raw": {
+    "icmp_tun0": 42.0,
+    "icmp_tun1": 86.0,
+    "tcp_tun0": 54.0,
+    "tcp_tun1": 98.0,
+    "udp_tun0": 58.0,
+    "udp_tun1": 115.0
+  },
+  "d_c_flows_by_proto_tunnel": {
+    "icmp_tun0": 25,
+    "icmp_tun1": 160,
+    "tcp_tun0": 4153,
+    "tcp_tun1": 3155,
+    "udp_tun0": 31492,
+    "udp_tun1": 215
+  }
+}

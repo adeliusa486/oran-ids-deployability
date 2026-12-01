@@ -1,0 +1,78 @@
+
+Loaded 58 entries from revision_experiments/ED-02/references_check.bib
+[  1/58] antonakakis2017mirai           REVIEW      sources=OpenAlex                           issues=2
+[  2/58] kolias2017ddos                 REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[  3/58] abdalla2022toward              REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[  4/58] bonati2021intelligence         REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[  5/58] niknam2022intelligent          REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[  6/58] wen2024spector                 REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=1
+[  7/58] polese2023understanding        REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[  8/58] siriwardhana2025descriptor     REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[  9/58] ilias2024moe5g                 REVIEW      sources=CrossRef,EuropePMC,OpenAlex,doi.org issues=1
+[ 10/58] samarakoon2022niddarxiv        REVIEW      sources=OpenAlex                           issues=0
+[ 11/58] sommer2010outside              REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 12/58] layeghy2023benchmarking        REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 13/58] samarakoon2022nidd             REVIEW      sources=DataCite,OpenAlex,doi.org          issues=0
+[ 14/58] scalingi2024detran             REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=1
+[ 15/58] layeghy2022generalisability    REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 16/58] abraheem2026bidirectional      REVIEW      sources=OpenAlex                           issues=1
+[ 17/58] axelsson2000baserate           REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 18/58] abedzadeh2025netslab           REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 19/58] nugraha2025fivegdatasets       REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 20/58] obiuwevwi2026realtime          REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=1
+[ 21/58] bonati2023openrangym           REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 22/58] etsi_wg11_threat               UNVERIFIED  sources=-                                  issues=1
+[ 23/58] polese2023coloran              REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 24/58] bonati2021scope                REVIEW      sources=OpenAlex                           issues=1
+[ 25/58] schmidt2021flexric             REVIEW      sources=OpenAlex                           issues=0
+[ 26/58] nikaein2014oai                 REVIEW      sources=OpenAlex                           issues=0
+[ 27/58] gomez2016srslte                REVIEW      sources=OpenAlex                           issues=1
+[ 28/58] koroniotis2019botiot           REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 29/58] liyanage2023openran            REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 30/58] fard2026crosslayer             REVIEW      sources=CrossRef,OpenAlex                  issues=2
+[ 31/58] mimran2022security             REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 32/58] sharafaldin2018cicids          REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 33/58] sarhan2021netflow              REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=1
+[ 34/58] neto2023ciciot                 REVIEW      sources=CrossRef,EuropePMC,OpenAlex,doi.org issues=0
+[ 35/58] sarhan2022standard             REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=1
+[ 36/58] groen2025implementing          REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 37/58] arp2022dosdonts                REVIEW      sources=-                                  issues=3
+[ 38/58] moustafa2021toniot             REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 39/58] ferrag2022edgeiiot             REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 40/58] pendlebury2019tesseract        REVIEW      sources=OpenAlex                           issues=1
+[ 41/58] apruzzese2023role              REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 42/58] flood2024smells                REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 43/58] shimodaira2000improving        REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 44/58] bickel2009discriminative       REVIEW      sources=CrossRef,OpenAlex                  issues=3
+[ 45/58] engelen2021troubleshooting     REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 46/58] ganin2016dann                  REVIEW      sources=CrossRef,OpenAlex                  issues=2
+[ 47/58] sun2016coral                   REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=3
+[ 48/58] kapoor2023leakage              REVIEW      sources=CrossRef,EuropePMC,OpenAlex,doi.org issues=0
+[ 49/58] nadeau2003inference            REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 50/58] etsi_e2gap                     UNVERIFIED  sources=-                                  issues=1
+[ 51/58] dhooge2020interdataset         REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 52/58] breiman2001random              REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=1
+[ 53/58] kus2022falsesense              REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=0
+[ 54/58] holm1979simple                 REVIEW      sources=OpenAlex                           issues=1
+[ 55/58] pedregosa2011scikit            REVIEW      sources=OpenAlex                           issues=2
+[ 56/58] chen2016xgboost                REVIEW      sources=OpenAlex                           issues=0
+[ 57/58] jin2013softcell                REVIEW      sources=OpenAlex                           issues=0
+[ 58/58] field2007bootstrapping         REVIEW      sources=CrossRef,OpenAlex,doi.org          issues=1
+
+Entry status:
+  REVIEW      56
+  UNVERIFIED  2
+
+Field verdicts:
+  OK          338
+  OPTIONAL    80
+  UNCHECKED   34
+  REVIEW      25
+  ADD         7
+  NOT_FOUND   2
+
+Wrote verification_report.csv and verification_report.md
+
+Report only - the .bib was not modified (use --apply to write corrections).
+
+34 field-level items need review across 24 entries - see verification_report.md

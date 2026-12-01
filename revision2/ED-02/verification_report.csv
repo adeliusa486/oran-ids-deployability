@@ -1,0 +1,487 @@
+key,entry_status,field,verdict,current,suggested,evidence,sources
+polese2023understanding,REVIEW,doi,OK,10.1109/COMST.2023.3239220,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,title,OK,"Understanding O-RAN: Architecture, Interfaces, Algorithms, Security, and Research Challenges",,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,year,OK,2023,,CrossRef,"CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,journal,OK,IEEE Communications Surveys & Tutorials,,"CrossRef: ""IEEE Communications Surveys &amp; Tutorials""","CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,volume,OK,25,,CrossRef,"CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,number,OK,2,,CrossRef,"CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,pages,OK,1376--1411,,CrossRef,"CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+polese2023understanding,REVIEW,issn,OPTIONAL,,1553-877X,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,doi,OK,10.1109/MNET.108.2100659,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,title,OK,Toward Next Generation Open Radio Access Networks: What O-RAN Can and Cannot Do!,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,author,OK,4 authors,,CrossRef: all 4 authors match in order,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,year,OK,2022,,CrossRef,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,journal,OK,IEEE Network,,"CrossRef: ""IEEE Network""","CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,volume,OK,36,,CrossRef,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,number,OK,6,,CrossRef,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,pages,OK,206--213,,CrossRef,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+abdalla2022toward,REVIEW,issn,OPTIONAL,,0890-8044,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+niknam2022intelligent,REVIEW,doi,OK,10.1109/GCWkshps56602.2022.10008676,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+niknam2022intelligent,REVIEW,title,OK,Intelligent O-RAN for Beyond 5G and 6G Wireless Networks,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+niknam2022intelligent,REVIEW,author,OK,8 authors,,CrossRef: all 8 authors match in order,"CrossRef,OpenAlex,doi.org"
+niknam2022intelligent,REVIEW,year,OK,2022,,CrossRef,"CrossRef,OpenAlex,doi.org"
+niknam2022intelligent,REVIEW,booktitle,OK,Proc. IEEE Globecom Workshops (GC Wkshps),,"CrossRef: ""2022 IEEE Globecom Workshops (GC Wkshps)""","CrossRef,OpenAlex,doi.org"
+niknam2022intelligent,REVIEW,pages,OK,215--220,,CrossRef,"CrossRef,OpenAlex,doi.org"
+niknam2022intelligent,REVIEW,publisher,OPTIONAL,,IEEE,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,doi,OK,10.1109/MCOM.101.2001120,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,title,OK,Intelligence and Learning in O-RAN for Data-Driven NextG Cellular Networks,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,year,OK,2021,,CrossRef,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,journal,OK,IEEE Communications Magazine,,"CrossRef: ""IEEE Communications Magazine""","CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,volume,OK,59,,CrossRef,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,number,OK,10,,CrossRef,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,pages,OK,21--27,,CrossRef,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+bonati2021intelligence,REVIEW,issn,OPTIONAL,,0163-6804,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+antonakakis2017mirai,REVIEW,doi,REVIEW,,,"no DOI in entry, and the search could NOT run (this venue may genuinely have none)",OpenAlex
+antonakakis2017mirai,REVIEW,title,OK,Understanding the Mirai Botnet,,OpenAlex sim=1.000,OpenAlex
+antonakakis2017mirai,REVIEW,author,REVIEW,"Antonakakis, Manos and April, Tim and Bailey, Michael and Bernhard, Matt and Bursztein, Elie and Cochran, Jaime and Durumeric, Zakir and Halderman, J. Alex and Invernizzi, Luca and Kallitsis, Michalis and Kumar, Deepak and Lever, Chaz and Ma, Zane and Mason, Joshua and Menscher, Damian and Seaman, Chad and Sullivan, Nick and Thomas, Kurt and Zhou, Yi","Antonakakis, Manos and April, Tim and Bailey, Michael and Bernhard, Matthew and Bursztein, Elie and Cochran, Jaime and Durumeric, Zakir and Halderman, J. Alex and Invernizzi, Luca and Kallitsis, Michalis and Kumar, Deepak and Lever, Chaz and Ma, Zane and Mason, Joshua and Menscher, Damian and Seaman, Chad and Sullivan, Nick and Thomas, Kurt and Zhou, Yi",OpenAlex: surnames all match; given-name variant(s): Matt -> Matthew (Bernhard),OpenAlex
+antonakakis2017mirai,REVIEW,year,OK,2017,,OpenAlex,OpenAlex
+antonakakis2017mirai,REVIEW,booktitle,OK,Proc. 26th USENIX Security Symposium,,"OpenAlex: ""USENIX Security Symposium""",OpenAlex
+antonakakis2017mirai,REVIEW,pages,OK,1093--1110,,OpenAlex,OpenAlex
+antonakakis2017mirai,REVIEW,url,UNCHECKED,https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/antonakakis,,CHECK_URLS is off,OpenAlex
+kolias2017ddos,REVIEW,doi,OK,10.1109/MC.2017.201,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,title,OK,DDoS in the IoT: Mirai and Other Botnets,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,author,OK,4 authors,,CrossRef: all 4 authors match in order,"CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,year,OK,2017,,CrossRef,"CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,journal,OK,Computer,,"CrossRef: ""Computer""","CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,volume,OK,50,,CrossRef,"CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,number,OK,7,,CrossRef,"CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,pages,OK,80--84,,CrossRef,"CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+kolias2017ddos,REVIEW,issn,OPTIONAL,,0018-9162,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+wen2024spector,REVIEW,doi,OK,10.14722/ndss.2024.24527,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+wen2024spector,REVIEW,title,OK,5G-Spector: An O-RAN Compliant Layer-3 Cellular Attack Detection Service,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+wen2024spector,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,OpenAlex,doi.org"
+wen2024spector,REVIEW,year,OK,2024,,CrossRef,"CrossRef,OpenAlex,doi.org"
+wen2024spector,REVIEW,booktitle,REVIEW,Proc. Network and Distributed System Security Symposium (NDSS),Proceedings 2024 Network and Distributed System Security Symposium,"registry venue differs: ""Proceedings 2024 Network and Distributed System Security Symposium"" per CrossRef","CrossRef,OpenAlex,doi.org"
+wen2024spector,REVIEW,publisher,OPTIONAL,,Internet Society,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+scalingi2024detran,REVIEW,doi,OK,10.1109/INFOCOM52122.2024.10621223,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+scalingi2024detran,REVIEW,title,OK,Det-RAN: Data-Driven Cross-Layer Real-Time Attack Detection in 5G Open RANs,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+scalingi2024detran,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,OpenAlex,doi.org"
+scalingi2024detran,REVIEW,year,OK,2024,,CrossRef,"CrossRef,OpenAlex,doi.org"
+scalingi2024detran,REVIEW,booktitle,REVIEW,Proc. IEEE Conf. on Computer Communications (INFOCOM),IEEE INFOCOM 2024 - IEEE Conference on Computer Communications,"registry venue differs: ""IEEE INFOCOM 2024 - IEEE Conference on Computer Communications"" per CrossRef","CrossRef,OpenAlex,doi.org"
+scalingi2024detran,REVIEW,pages,OK,41--50,,CrossRef,"CrossRef,OpenAlex,doi.org"
+scalingi2024detran,REVIEW,publisher,OPTIONAL,,IEEE,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+samarakoon2022niddarxiv,REVIEW,title,OK,5G-NIDD: A Comprehensive Network Intrusion Detection Dataset Generated over 5G Wireless Network,,OpenAlex sim=1.000,OpenAlex
+samarakoon2022niddarxiv,REVIEW,author,UNCHECKED,8 authors,,no author list in any identity-confirmed record,OpenAlex
+samarakoon2022niddarxiv,REVIEW,year,UNCHECKED,2022,,no year in any trusted record,OpenAlex
+samarakoon2022niddarxiv,REVIEW,url,UNCHECKED,https://arxiv.org/abs/2212.01298,,CHECK_URLS is off,OpenAlex
+samarakoon2022niddarxiv,REVIEW,_duplicate,REVIEW,samarakoon2022niddarxiv,,possible duplicate of samarakoon2022nidd (same title),OpenAlex
+siriwardhana2025descriptor,REVIEW,doi,OK,10.1109/IEEEDATA.2025.3592888,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+siriwardhana2025descriptor,REVIEW,title,OK,Descriptor: 5G Wireless Network Intrusion Detection Dataset (5G-NIDD),,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+siriwardhana2025descriptor,REVIEW,author,OK,8 authors,,CrossRef: all 8 authors match in order,"CrossRef,OpenAlex,doi.org"
+siriwardhana2025descriptor,REVIEW,year,OK,2025,,CrossRef,"CrossRef,OpenAlex,doi.org"
+siriwardhana2025descriptor,REVIEW,journal,OK,IEEE Data Descriptions,,"CrossRef: ""IEEE Data Descriptions""","CrossRef,OpenAlex,doi.org"
+siriwardhana2025descriptor,REVIEW,volume,OK,2,,CrossRef,"CrossRef,OpenAlex,doi.org"
+siriwardhana2025descriptor,REVIEW,pages,OK,358--369,,CrossRef,"CrossRef,OpenAlex,doi.org"
+siriwardhana2025descriptor,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+siriwardhana2025descriptor,REVIEW,issn,OPTIONAL,,2995-4274,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,doi,OK,10.3389/frai.2025.1708953,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,EuropePMC,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,title,OK,Convolutional Neural Networks and Mixture of Experts for Intrusion Detection in 5G Networks and beyond,,CrossRef sim=1.000,"CrossRef,EuropePMC,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,EuropePMC,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,year,OK,2026,,CrossRef,"CrossRef,EuropePMC,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,journal,OK,Frontiers in Artificial Intelligence,,"CrossRef: ""Frontiers in Artificial Intelligence""","CrossRef,EuropePMC,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,volume,OK,8,,CrossRef,"CrossRef,EuropePMC,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,pages,REVIEW,1708953,1708953--1708953,"sources disagree - OpenAlex:1708953-1708953, EuropePMC:1708953","CrossRef,EuropePMC,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,publisher,OPTIONAL,,Frontiers Media SA,CrossRef has this; most styles do not require it,"CrossRef,EuropePMC,OpenAlex,doi.org"
+ilias2024moe5g,REVIEW,issn,OPTIONAL,,2624-8212,CrossRef has this; most styles do not require it,"CrossRef,EuropePMC,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,doi,OK,10.1016/j.compeleceng.2023.108692,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,title,OK,Explainable Cross-Domain Evaluation of ML-Based Network Intrusion Detection Systems,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,author,OK,2 authors,,CrossRef: all 2 authors match in order,"CrossRef,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,year,OK,2023,,CrossRef,"CrossRef,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,journal,OK,Computers and Electrical Engineering,,"CrossRef: ""Computers and Electrical Engineering""","CrossRef,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,volume,OK,108,,CrossRef,"CrossRef,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,pages,OK,108692,,"CrossRef (others differ: OpenAlex:108692-108692, OpenAlex:108692-108692)","CrossRef,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+layeghy2022generalisability,REVIEW,issn,OPTIONAL,,0045-7906,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,doi,OK,10.1016/j.jisa.2023.103689,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,title,OK,Benchmarking the Benchmark: Comparing Synthetic and Real-World Network IDS Datasets,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,author,OK,3 authors,,CrossRef: all 3 authors match in order,"CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,year,OK,2024,,CrossRef,"CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,journal,OK,Journal of Information Security and Applications,,"CrossRef: ""Journal of Information Security and Applications""","CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,volume,OK,80,,CrossRef,"CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,pages,OK,103689,,"CrossRef (others differ: OpenAlex:103689-103689, OpenAlex:103689-103689)","CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+layeghy2023benchmarking,REVIEW,issn,OPTIONAL,,2214-2126,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,doi,OK,10.1145/357830.357849,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,title,OK,The Base-Rate Fallacy and the Difficulty of Intrusion Detection,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,author,OK,1 authors,,CrossRef: all 1 authors match in order,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,year,OK,2000,,CrossRef,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,journal,OK,ACM Transactions on Information and System Security,,"CrossRef: ""ACM Transactions on Information and System Security""","CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,volume,OK,3,,CrossRef,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,number,OK,3,,CrossRef,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,pages,OK,186--205,,CrossRef,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,publisher,OPTIONAL,,Association for Computing Machinery (ACM),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+axelsson2000baserate,REVIEW,issn,OPTIONAL,,1094-9224,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+sommer2010outside,REVIEW,doi,OK,10.1109/SP.2010.25,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+sommer2010outside,REVIEW,title,OK,Outside the Closed World: On Using Machine Learning for Network Intrusion Detection,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+sommer2010outside,REVIEW,author,OK,2 authors,,CrossRef: all 2 authors match in order,"CrossRef,OpenAlex,doi.org"
+sommer2010outside,REVIEW,year,OK,2010,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sommer2010outside,REVIEW,booktitle,OK,Proc. IEEE Symposium on Security and Privacy,,"CrossRef: ""2010 IEEE Symposium on Security and Privacy""","CrossRef,OpenAlex,doi.org"
+sommer2010outside,REVIEW,pages,OK,305--316,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sommer2010outside,REVIEW,publisher,OPTIONAL,,IEEE,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,doi,OK,10.1109/IEEEDATA.2025.3614167,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,title,OK,Descriptor: 5G Open Radio Access Network Multi-Modal Intrusion Detection Dataset (NetsLab-5GORAN-IDD),,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,year,OK,2025,,CrossRef,"CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,journal,OK,IEEE Data Descriptions,,"CrossRef: ""IEEE Data Descriptions""","CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,volume,OK,2,,CrossRef,"CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,pages,OK,348--357,,CrossRef,"CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+abedzadeh2025netslab,REVIEW,issn,OPTIONAL,,2995-4274,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+samarakoon2022nidd,REVIEW,doi,OK,10.21227/xtep-hv36,,resolves on DataCite+OpenAlex+doi.org,"DataCite,OpenAlex,doi.org"
+samarakoon2022nidd,REVIEW,title,OK,5G-NIDD: A Comprehensive Network Intrusion Detection Dataset Generated over 5G Wireless Network,,OpenAlex sim=1.000,"DataCite,OpenAlex,doi.org"
+samarakoon2022nidd,REVIEW,author,OK,8 authors,,DataCite: all 8 authors match in order,"DataCite,OpenAlex,doi.org"
+samarakoon2022nidd,REVIEW,year,OK,2022,,DataCite,"DataCite,OpenAlex,doi.org"
+samarakoon2022nidd,REVIEW,publisher,OPTIONAL,,IEEE DataPort,DataCite has this; most styles do not require it,"DataCite,OpenAlex,doi.org"
+samarakoon2022nidd,REVIEW,_duplicate,REVIEW,samarakoon2022nidd,,possible duplicate of samarakoon2022niddarxiv (same title),"DataCite,OpenAlex,doi.org"
+nugraha2025fivegdatasets,REVIEW,doi,OK,10.1109/CSR64739.2025.11130023,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+nugraha2025fivegdatasets,REVIEW,title,OK,A Comprehensive 5G Dataset for Control and Data Plane Security and Resource Management,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+nugraha2025fivegdatasets,REVIEW,author,OK,10 authors,,CrossRef: all 10 authors match in order,"CrossRef,OpenAlex,doi.org"
+nugraha2025fivegdatasets,REVIEW,year,OK,2025,,CrossRef,"CrossRef,OpenAlex,doi.org"
+nugraha2025fivegdatasets,REVIEW,booktitle,OK,Proc. IEEE International Conference on Cyber Security and Resilience (CSR),,"CrossRef: ""2025 IEEE International Conference on Cyber Security and Resilience (CSR)""","CrossRef,OpenAlex,doi.org"
+nugraha2025fivegdatasets,REVIEW,pages,OK,326--333,,CrossRef,"CrossRef,OpenAlex,doi.org"
+nugraha2025fivegdatasets,REVIEW,publisher,OPTIONAL,,IEEE,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+abraheem2026bidirectional,REVIEW,doi,ADD,,10.5281/zenodo.21678600,found via OpenAlex,OpenAlex
+abraheem2026bidirectional,REVIEW,title,OK,Bidirectional Cross-Dataset Generalization and Label-Efficient Adaptation for 5G Network Intrusion Detection,,OpenAlex sim=1.000,OpenAlex
+abraheem2026bidirectional,REVIEW,author,OK,2 authors,,OpenAlex: all 2 authors match in order,OpenAlex
+abraheem2026bidirectional,REVIEW,year,OK,2026,,OpenAlex,OpenAlex
+abraheem2026bidirectional,REVIEW,journal,OK,Wadi Alshatti University Journal of Pure and Applied Sciences,,"OpenAlex: ""Wadi Alshatti University Journal of Pure and Applied Sciences""",OpenAlex
+abraheem2026bidirectional,REVIEW,volume,OK,4,,OpenAlex,OpenAlex
+abraheem2026bidirectional,REVIEW,number,OK,2,,OpenAlex,OpenAlex
+abraheem2026bidirectional,REVIEW,pages,OK,200--214,,OpenAlex,OpenAlex
+abraheem2026bidirectional,REVIEW,publisher,OPTIONAL,,Wadi Alshatti University,OpenAlex has this; most styles do not require it,OpenAlex
+abraheem2026bidirectional,REVIEW,issn,OPTIONAL,,3006-0877,OpenAlex has this; most styles do not require it,OpenAlex
+abraheem2026bidirectional,REVIEW,url,UNCHECKED,https://waujpas.com/index.php/journal/article/view/509,,CHECK_URLS is off,OpenAlex
+obiuwevwi2026realtime,REVIEW,doi,OK,10.1109/ICCCN69946.2026.11662852,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+obiuwevwi2026realtime,REVIEW,title,OK,Enabling Real-Time AI in O-RAN: Deploying and Measuring AI Inside a Near-RT RIC xApp,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+obiuwevwi2026realtime,REVIEW,author,OK,10 authors,,CrossRef: all 10 authors match in order,"CrossRef,OpenAlex,doi.org"
+obiuwevwi2026realtime,REVIEW,year,OK,2026,,CrossRef,"CrossRef,OpenAlex,doi.org"
+obiuwevwi2026realtime,REVIEW,booktitle,REVIEW,Proc. 35th Int. Conf. on Computer Communications and Networks (ICCCN),2026 35th International Conference on Computer Communications and Networks (ICCCN),"registry venue differs: ""2026 35th International Conference on Computer Communications and Networks (ICCCN)"" per CrossRef","CrossRef,OpenAlex,doi.org"
+obiuwevwi2026realtime,REVIEW,pages,OK,1--9,,CrossRef,"CrossRef,OpenAlex,doi.org"
+obiuwevwi2026realtime,REVIEW,publisher,OPTIONAL,,IEEE,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,doi,OK,10.1016/j.comnet.2022.109502,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,title,OK,"OpenRAN Gym: AI/ML Development, Data Collection, and Testing for O-RAN on PAWR Platforms",,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,year,OK,2023,,CrossRef,"CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,journal,OK,Computer Networks,,"CrossRef: ""Computer Networks""","CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,volume,OK,220,,CrossRef,"CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,pages,OK,109502,,"CrossRef (others differ: OpenAlex:109502-109502, OpenAlex:109502-109502)","CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+bonati2023openrangym,REVIEW,issn,OPTIONAL,,1389-1286,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+bonati2021scope,REVIEW,doi,OK,10.1145/3458864.3466863,,resolves on CrossRef+OpenAlex+doi.org,OpenAlex
+bonati2021scope,REVIEW,title,OK,SCOPE: An Open and Softwarized Prototyping Platform for NextG Systems,,OpenAlex sim=1.000,OpenAlex
+bonati2021scope,REVIEW,author,OK,4 authors,,OpenAlex: all 4 authors match in order,OpenAlex
+bonati2021scope,REVIEW,year,OK,2021,,OpenAlex,OpenAlex
+bonati2021scope,REVIEW,booktitle,REVIEW,Proc. ACM MobiSys,"International Conference on Mobile Systems, Applications, and Services","registry venue differs: ""International Conference on Mobile Systems, Applications, and Services"" per OpenAlex",OpenAlex
+bonati2021scope,REVIEW,pages,OK,415--426,,OpenAlex,OpenAlex
+bonati2021scope,REVIEW,publisher,OPTIONAL,,Association for Computing Machinery,OpenAlex has this; most styles do not require it,OpenAlex
+polese2023coloran,REVIEW,doi,OK,10.1109/TMC.2022.3188013,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,title,OK,ColO-RAN: Developing Machine Learning-Based xApps for Open RAN Closed-Loop Control on Programmable Experimental Platforms,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,year,OK,2023,,CrossRef,"CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,journal,OK,IEEE Transactions on Mobile Computing,,"CrossRef: ""IEEE Transactions on Mobile Computing""","CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,volume,OK,22,,CrossRef,"CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,number,OK,10,,CrossRef,"CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,pages,OK,5787--5800,,CrossRef,"CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+polese2023coloran,REVIEW,issn,OPTIONAL,,1536-1233,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+schmidt2021flexric,REVIEW,doi,OK,10.1145/3485983.3494870,,resolves on CrossRef+OpenAlex+doi.org,OpenAlex
+schmidt2021flexric,REVIEW,title,OK,FlexRIC: An SDK for Next-Generation SD-RANs,,OpenAlex sim=1.000,OpenAlex
+schmidt2021flexric,REVIEW,author,OK,3 authors,,OpenAlex: all 3 authors match in order,OpenAlex
+schmidt2021flexric,REVIEW,year,OK,2021,,OpenAlex,OpenAlex
+schmidt2021flexric,REVIEW,booktitle,OK,Proc. ACM CoNEXT,,"OpenAlex: ""ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)""",OpenAlex
+schmidt2021flexric,REVIEW,pages,OK,411--425,,OpenAlex,OpenAlex
+schmidt2021flexric,REVIEW,publisher,OPTIONAL,,Association for Computing Machinery,OpenAlex has this; most styles do not require it,OpenAlex
+nikaein2014oai,REVIEW,doi,OK,10.1145/2677046.2677053,,resolves on CrossRef+OpenAlex+doi.org,OpenAlex
+nikaein2014oai,REVIEW,title,OK,OpenAirInterface: A Flexible Platform for 5G Research,,OpenAlex sim=1.000,OpenAlex
+nikaein2014oai,REVIEW,author,OK,6 authors,,OpenAlex: all 6 authors match in order,OpenAlex
+nikaein2014oai,REVIEW,year,OK,2014,,OpenAlex,OpenAlex
+nikaein2014oai,REVIEW,journal,OK,ACM SIGCOMM Computer Communication Review,,"OpenAlex: ""ACM SIGCOMM Computer Communication Review""",OpenAlex
+nikaein2014oai,REVIEW,volume,OK,44,,OpenAlex,OpenAlex
+nikaein2014oai,REVIEW,number,OK,5,,OpenAlex,OpenAlex
+nikaein2014oai,REVIEW,pages,OK,33--38,,OpenAlex,OpenAlex
+nikaein2014oai,REVIEW,publisher,OPTIONAL,,Association for Computing Machinery,OpenAlex has this; most styles do not require it,OpenAlex
+nikaein2014oai,REVIEW,issn,OPTIONAL,,0146-4833,OpenAlex has this; most styles do not require it,OpenAlex
+gomez2016srslte,REVIEW,doi,OK,10.1145/2980159.2980163,,resolves on CrossRef+OpenAlex+doi.org,OpenAlex
+gomez2016srslte,REVIEW,title,OK,srsLTE: An Open-Source Platform for LTE Evolution and Experimentation,,OpenAlex sim=1.000,OpenAlex
+gomez2016srslte,REVIEW,author,REVIEW,"Gomez-Miguelez, Ismael and Garcia-Saavedra, Andres and Sutton, Paul D. and Serrano, Pablo and Cano, Cristina and Leith, Doug J.","G{\'{o}}mez-Migu{\'{e}}lez, Ismael and Garc{\'{i}}a‐Saavedra, Andr{\'{e}}s and Sutton, Paul D. and Serrano, Pablo and Cano, Cristina and Leith, Douglas J.",OpenAlex: surnames all match; given-name variant(s): Doug J. -> Douglas J. (Leith),OpenAlex
+gomez2016srslte,REVIEW,year,OK,2016,,OpenAlex,OpenAlex
+gomez2016srslte,REVIEW,booktitle,OK,Proc. ACM WiNTECH,,"OpenAlex: ""ACM International Workshop on Wireless Network Testbeds, Experimental Evaluation and Characterization (WiNTECH)""",OpenAlex
+gomez2016srslte,REVIEW,pages,OK,25--32,,OpenAlex,OpenAlex
+gomez2016srslte,REVIEW,publisher,OPTIONAL,,Association for Computing Machinery,OpenAlex has this; most styles do not require it,OpenAlex
+etsi_wg11_threat,UNVERIFIED,_record,NOT_FOUND,,,entry could NOT be checked - registries unreachable,
+liyanage2023openran,REVIEW,doi,OK,10.1016/j.jnca.2023.103621,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+liyanage2023openran,REVIEW,title,OK,Open RAN Security: Challenges and Opportunities,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+liyanage2023openran,REVIEW,author,OK,4 authors,,CrossRef: all 4 authors match in order,"CrossRef,OpenAlex,doi.org"
+liyanage2023openran,REVIEW,year,OK,2023,,CrossRef,"CrossRef,OpenAlex,doi.org"
+liyanage2023openran,REVIEW,journal,OK,Journal of Network and Computer Applications,,"CrossRef: ""Journal of Network and Computer Applications""","CrossRef,OpenAlex,doi.org"
+liyanage2023openran,REVIEW,volume,OK,214,,CrossRef,"CrossRef,OpenAlex,doi.org"
+liyanage2023openran,REVIEW,pages,OK,103621,,"CrossRef (others differ: OpenAlex:103621-103621, OpenAlex:103621-103621)","CrossRef,OpenAlex,doi.org"
+liyanage2023openran,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+liyanage2023openran,REVIEW,issn,OPTIONAL,,1084-8045,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,doi,OK,10.1016/j.cose.2022.102890,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,title,OK,Security of Open Radio Access Networks,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,author,OK,8 authors,,CrossRef: all 8 authors match in order,"CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,year,OK,2022,,CrossRef,"CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,journal,OK,Computers & Security,,"CrossRef: ""Computers &amp; Security""","CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,volume,OK,122,,CrossRef,"CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,pages,OK,102890,,"CrossRef (others differ: OpenAlex:102890-102890, OpenAlex:102890-102890)","CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+mimran2022security,REVIEW,issn,OPTIONAL,,0167-4048,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,doi,OK,10.1109/MNET.2024.3434419,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,title,OK,"Implementing and Evaluating Security in O-RAN: Interfaces, Intelligence, and Platforms",,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,author,OK,7 authors,,CrossRef: all 7 authors match in order,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,year,OK,2025,,CrossRef,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,journal,OK,IEEE Network,,"CrossRef: ""IEEE Network""","CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,volume,OK,39,,CrossRef,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,number,OK,1,,CrossRef,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,pages,OK,227--234,,CrossRef,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+groen2025implementing,REVIEW,issn,OPTIONAL,,0890-8044,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+fard2026crosslayer,REVIEW,doi,ADD,,10.1109/csr69374.2026.11759990,found via OpenAlex,"CrossRef,OpenAlex"
+fard2026crosslayer,REVIEW,title,OK,Cross-Layer Intrusion Detection in 5G O-RAN: Gains and Limits of Fusing Radio Telemetry with Network Flow Records,,CrossRef sim=1.000,"CrossRef,OpenAlex"
+fard2026crosslayer,REVIEW,author,OK,3 authors,,OpenAlex: all 3 authors match in order,"CrossRef,OpenAlex"
+fard2026crosslayer,REVIEW,year,OK,2026,,OpenAlex,"CrossRef,OpenAlex"
+fard2026crosslayer,REVIEW,pages,ADD,,52--59,OpenAlex,"CrossRef,OpenAlex"
+fard2026crosslayer,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers,OpenAlex has this; most styles do not require it,"CrossRef,OpenAlex"
+fard2026crosslayer,REVIEW,url,UNCHECKED,https://arxiv.org/abs/2606.22450,,CHECK_URLS is off,"CrossRef,OpenAlex"
+koroniotis2019botiot,REVIEW,doi,OK,10.1016/j.future.2019.05.041,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+koroniotis2019botiot,REVIEW,title,OK,Towards the Development of Realistic Botnet Dataset in the Internet of Things for Network Forensic Analytics: Bot-IoT Dataset,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+koroniotis2019botiot,REVIEW,author,OK,4 authors,,CrossRef: all 4 authors match in order,"CrossRef,OpenAlex,doi.org"
+koroniotis2019botiot,REVIEW,year,OK,2019,,CrossRef,"CrossRef,OpenAlex,doi.org"
+koroniotis2019botiot,REVIEW,journal,OK,Future Generation Computer Systems,,"CrossRef: ""Future Generation Computer Systems""","CrossRef,OpenAlex,doi.org"
+koroniotis2019botiot,REVIEW,volume,OK,100,,CrossRef,"CrossRef,OpenAlex,doi.org"
+koroniotis2019botiot,REVIEW,pages,OK,779--796,,CrossRef,"CrossRef,OpenAlex,doi.org"
+koroniotis2019botiot,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+koroniotis2019botiot,REVIEW,issn,OPTIONAL,,0167-739X,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,doi,OK,10.1016/j.scs.2021.102994,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,title,OK,A New Distributed Architecture for Evaluating AI-Based Security Systems at the Edge: Network TON_IoT Datasets,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,author,OK,1 authors,,CrossRef: all 1 authors match in order,"CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,year,OK,2021,,CrossRef,"CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,journal,OK,Sustainable Cities and Society,,"CrossRef: ""Sustainable Cities and Society""","CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,volume,OK,72,,CrossRef,"CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,pages,OK,102994,,CrossRef (others differ: OpenAlex:102994-102994),"CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+moustafa2021toniot,REVIEW,issn,OPTIONAL,,2210-6707,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,doi,OK,10.1109/ACCESS.2022.3165809,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,title,OK,Edge-IIoTset: A New Comprehensive Realistic Cyber Security Dataset of IoT and IIoT Applications for Centralized and Federated Learning,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,author,OK,5 authors,,CrossRef: all 5 authors match in order,"CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,year,OK,2022,,CrossRef,"CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,journal,OK,IEEE Access,,"CrossRef: ""IEEE Access""","CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,volume,OK,10,,CrossRef,"CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,pages,OK,40281--40306,,CrossRef,"CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,publisher,OPTIONAL,,Institute of Electrical and Electronics Engineers (IEEE),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+ferrag2022edgeiiot,REVIEW,issn,OPTIONAL,,2169-3536,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,doi,OK,10.3390/s23135941,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,title,OK,CICIoT2023: A Real-Time Dataset and Benchmark for Large-Scale Attacks in IoT Environment,,CrossRef sim=1.000,"CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,author,OK,6 authors,,CrossRef: all 6 authors match in order,"CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,year,OK,2023,,CrossRef,"CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,journal,OK,Sensors,,"CrossRef: ""Sensors""","CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,volume,OK,23,,CrossRef,"CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,number,OK,13,,CrossRef,"CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,pages,OK,5941,,"CrossRef (others differ: OpenAlex:5941-5941, OpenAlex:5941-5941)","CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,publisher,OPTIONAL,,MDPI AG,CrossRef has this; most styles do not require it,"CrossRef,EuropePMC,OpenAlex,doi.org"
+neto2023ciciot,REVIEW,issn,OPTIONAL,,1424-8220,CrossRef has this; most styles do not require it,"CrossRef,EuropePMC,OpenAlex,doi.org"
+sharafaldin2018cicids,REVIEW,doi,OK,10.5220/0006639801080116,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+sharafaldin2018cicids,REVIEW,title,OK,Toward Generating a New Intrusion Detection Dataset and Intrusion Traffic Characterization,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+sharafaldin2018cicids,REVIEW,author,OK,3 authors,,CrossRef: all 3 authors match in order,"CrossRef,OpenAlex,doi.org"
+sharafaldin2018cicids,REVIEW,year,OK,2018,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sharafaldin2018cicids,REVIEW,booktitle,OK,Proc. 4th Int. Conf. on Information Systems Security and Privacy (ICISSP),,"CrossRef: ""Proceedings of the 4th International Conference on Information Systems Security and Privacy""","CrossRef,OpenAlex,doi.org"
+sharafaldin2018cicids,REVIEW,pages,OK,108--116,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sharafaldin2018cicids,REVIEW,publisher,OPTIONAL,,SCITEPRESS - Science and Technology Publications,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+sarhan2021netflow,REVIEW,doi,OK,10.1007/978-3-030-72802-1_9,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+sarhan2021netflow,REVIEW,title,OK,NetFlow Datasets for Machine Learning-Based Network Intrusion Detection Systems,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+sarhan2021netflow,REVIEW,author,OK,4 authors,,CrossRef: all 4 authors match in order,"CrossRef,OpenAlex,doi.org"
+sarhan2021netflow,REVIEW,year,OK,2021,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sarhan2021netflow,REVIEW,booktitle,REVIEW,"Big Data Technologies and Applications (BDTA/WiCON), LNICST","Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering","registry venue differs: ""Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering"" per CrossRef","CrossRef,OpenAlex,doi.org"
+sarhan2021netflow,REVIEW,volume,UNCHECKED,371,,no trusted record carries this field,"CrossRef,OpenAlex,doi.org"
+sarhan2021netflow,REVIEW,pages,OK,117--135,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sarhan2021netflow,REVIEW,publisher,OPTIONAL,,Springer International Publishing,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,doi,OK,10.1007/s11036-021-01843-0,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,title,OK,Towards a Standard Feature Set for Network Intrusion Detection System Datasets,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,author,OK,3 authors,,CrossRef: all 3 authors match in order,"CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,year,REVIEW,2022,2021,"CrossRef says 2021 (online-first vs issue year, or preprint vs published)","CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,journal,OK,Mobile Networks and Applications,,"CrossRef: ""Mobile Networks and Applications""","CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,volume,OK,27,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,number,OK,1,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,pages,OK,357--370,,CrossRef,"CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,publisher,OPTIONAL,,Springer Science and Business Media LLC,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+sarhan2022standard,REVIEW,issn,OPTIONAL,,1383-469X,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+engelen2021troubleshooting,REVIEW,doi,OK,10.1109/SPW53761.2021.00009,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+engelen2021troubleshooting,REVIEW,title,OK,Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case Study,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+engelen2021troubleshooting,REVIEW,author,OK,3 authors,,CrossRef: all 3 authors match in order,"CrossRef,OpenAlex,doi.org"
+engelen2021troubleshooting,REVIEW,year,OK,2021,,CrossRef,"CrossRef,OpenAlex,doi.org"
+engelen2021troubleshooting,REVIEW,booktitle,OK,Proc. IEEE Security and Privacy Workshops (SPW),,"CrossRef: ""2021 IEEE Security and Privacy Workshops (SPW)""","CrossRef,OpenAlex,doi.org"
+engelen2021troubleshooting,REVIEW,pages,OK,7--12,,CrossRef,"CrossRef,OpenAlex,doi.org"
+engelen2021troubleshooting,REVIEW,publisher,OPTIONAL,,IEEE,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+flood2024smells,REVIEW,doi,OK,10.1109/EuroSP60621.2024.00042,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+flood2024smells,REVIEW,title,OK,Bad Design Smells in Benchmark NIDS Datasets,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+flood2024smells,REVIEW,author,OK,4 authors,,CrossRef: all 4 authors match in order,"CrossRef,OpenAlex,doi.org"
+flood2024smells,REVIEW,year,OK,2024,,CrossRef,"CrossRef,OpenAlex,doi.org"
+flood2024smells,REVIEW,booktitle,OK,Proc. IEEE European Symposium on Security and Privacy (EuroS&P),,"CrossRef: ""2024 IEEE 9th European Symposium on Security and Privacy (EuroS&amp;amp;P)""","CrossRef,OpenAlex,doi.org"
+flood2024smells,REVIEW,pages,OK,658--675,,CrossRef,"CrossRef,OpenAlex,doi.org"
+flood2024smells,REVIEW,publisher,OPTIONAL,,IEEE,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+arp2022dosdonts,REVIEW,doi,REVIEW,,,"no DOI in entry, and the search could NOT run (this venue may genuinely have none)",
+arp2022dosdonts,REVIEW,title,REVIEW,Dos and Don'ts of Machine Learning in Computer Security,Lessons Learned on Machine Learning for Computer Security,CrossRef: Lessons Learned on Machine Learning for Computer Security (sim=0.80),
+arp2022dosdonts,REVIEW,author,UNCHECKED,8 authors,,no author list in any identity-confirmed record,
+arp2022dosdonts,REVIEW,year,UNCHECKED,2022,,no year in any trusted record,
+arp2022dosdonts,REVIEW,booktitle,UNCHECKED,Proc. 31st USENIX Security Symposium,,no container title in any trusted record,
+arp2022dosdonts,REVIEW,pages,UNCHECKED,3971--3988,,no trusted record carries this field,
+arp2022dosdonts,REVIEW,ENTRYTYPE,REVIEW,inproceedings,,"CrossRef classifies this as ""journal-article""",
+arp2022dosdonts,REVIEW,url,UNCHECKED,https://www.usenix.org/conference/usenixsecurity22/presentation/arp,,CHECK_URLS is off,
+kapoor2023leakage,REVIEW,doi,OK,10.1016/j.patter.2023.100804,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,title,OK,Leakage and the Reproducibility Crisis in Machine-Learning-Based Science,,CrossRef sim=1.000,"CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,author,OK,2 authors,,CrossRef: all 2 authors match in order,"CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,year,OK,2023,,CrossRef,"CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,journal,OK,Patterns,,"CrossRef: ""Patterns""","CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,volume,OK,4,,CrossRef,"CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,number,OK,9,,CrossRef,"CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,pages,OK,100804,,"CrossRef (others differ: OpenAlex:100804-100804, OpenAlex:100804-100804)","CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,EuropePMC,OpenAlex,doi.org"
+kapoor2023leakage,REVIEW,issn,OPTIONAL,,2666-3899,CrossRef has this; most styles do not require it,"CrossRef,EuropePMC,OpenAlex,doi.org"
+pendlebury2019tesseract,REVIEW,doi,REVIEW,,,"no DOI in entry, and the search could NOT run (this venue may genuinely have none)",OpenAlex
+pendlebury2019tesseract,REVIEW,title,OK,TESSERACT: Eliminating Experimental Bias in Malware Classification across Space and Time,,OpenAlex sim=1.000,OpenAlex
+pendlebury2019tesseract,REVIEW,author,UNCHECKED,5 authors,,no author list in any identity-confirmed record,OpenAlex
+pendlebury2019tesseract,REVIEW,year,UNCHECKED,2019,,no year in any trusted record,OpenAlex
+pendlebury2019tesseract,REVIEW,booktitle,UNCHECKED,Proc. 28th USENIX Security Symposium,,no container title in any trusted record,OpenAlex
+pendlebury2019tesseract,REVIEW,pages,UNCHECKED,729--746,,no trusted record carries this field,OpenAlex
+pendlebury2019tesseract,REVIEW,url,UNCHECKED,https://www.usenix.org/conference/usenixsecurity19/presentation/pendlebury,,CHECK_URLS is off,OpenAlex
+apruzzese2023role,REVIEW,doi,OK,10.1145/3545574,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,title,OK,The Role of Machine Learning in Cybersecurity,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,author,OK,7 authors,,CrossRef: all 7 authors match in order,"CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,year,OK,2023,,CrossRef,"CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,journal,OK,Digital Threats: Research and Practice,,"CrossRef: ""Digital Threats: Research and Practice""","CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,volume,OK,4,,CrossRef,"CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,number,OK,1,,CrossRef,"CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,pages,OK,1--38,,CrossRef,"CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,publisher,OPTIONAL,,Association for Computing Machinery (ACM),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+apruzzese2023role,REVIEW,issn,OPTIONAL,,2692-1626,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+kus2022falsesense,REVIEW,doi,OK,10.1145/3494107.3522773,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+kus2022falsesense,REVIEW,title,OK,A False Sense of Security? Revisiting the State of Machine Learning-Based Industrial Intrusion Detection,,CrossRef sim=0.950,"CrossRef,OpenAlex,doi.org"
+kus2022falsesense,REVIEW,author,OK,8 authors,,CrossRef: all 8 authors match in order,"CrossRef,OpenAlex,doi.org"
+kus2022falsesense,REVIEW,year,OK,2022,,CrossRef,"CrossRef,OpenAlex,doi.org"
+kus2022falsesense,REVIEW,booktitle,OK,Proc. ACM Cyber-Physical System Security Workshop (CPSS),,"CrossRef: ""Proceedings of the 8th ACM on Cyber-Physical System Security Workshop""","CrossRef,OpenAlex,doi.org"
+kus2022falsesense,REVIEW,pages,OK,73--84,,CrossRef,"CrossRef,OpenAlex,doi.org"
+kus2022falsesense,REVIEW,publisher,OPTIONAL,,ACM,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,doi,OK,10.1016/j.jisa.2020.102564,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,title,OK,Inter-Dataset Generalization Strength of Supervised Machine Learning Methods for Intrusion Detection,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,author,OK,4 authors,,CrossRef: all 4 authors match in order,"CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,year,OK,2020,,CrossRef,"CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,journal,OK,Journal of Information Security and Applications,,"CrossRef: ""Journal of Information Security and Applications""","CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,volume,OK,54,,CrossRef,"CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,pages,OK,102564,,"CrossRef (others differ: OpenAlex:102564-102564, OpenAlex:102564-102564)","CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+dhooge2020interdataset,REVIEW,issn,OPTIONAL,,2214-2126,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,doi,OK,10.1016/S0378-3758(00)00115-4,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,title,OK,Improving Predictive Inference under Covariate Shift by Weighting the Log-Likelihood Function,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,author,OK,1 authors,,CrossRef: all 1 authors match in order,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,year,OK,2000,,CrossRef,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,journal,OK,Journal of Statistical Planning and Inference,,"CrossRef: ""Journal of Statistical Planning and Inference""","CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,volume,OK,90,,CrossRef,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,number,OK,2,,CrossRef,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,pages,OK,227--244,,CrossRef,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,publisher,OPTIONAL,,Elsevier BV,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+shimodaira2000improving,REVIEW,issn,OPTIONAL,,0378-3758,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+bickel2009discriminative,REVIEW,doi,ADD,,10.5555/1577069.1755858,found via OpenAlex,"CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,title,OK,Discriminative Learning under Covariate Shift,,CrossRef sim=0.950,"CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,author,OK,3 authors,,OpenAlex: all 3 authors match in order,"CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,year,OK,2009,,OpenAlex,"CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,journal,REVIEW,Journal of Machine Learning Research,publish.UP (University of Potsdam),"OpenAlex: ""publish.UP (University of Potsdam)"" | NOT auto-applied: a registry was unreachable during this run, so sources could not be cross-checked. Re-run when online.","CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,volume,OK,10,,OpenAlex,"CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,number,OK,75,,OpenAlex,"CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,pages,OK,2137--2155,,OpenAlex,"CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,publisher,OPTIONAL,,University of Potsdam,OpenAlex has this; most styles do not require it,"CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,ENTRYTYPE,REVIEW,article,,"CrossRef classifies this as ""book-chapter""","CrossRef,OpenAlex"
+bickel2009discriminative,REVIEW,url,UNCHECKED,https://jmlr.org/papers/v10/bickel09a.html,,CHECK_URLS is off,"CrossRef,OpenAlex"
+sun2016coral,REVIEW,doi,OK,10.1609/aaai.v30i1.10306,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,title,OK,Return of Frustratingly Easy Domain Adaptation,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,author,OK,3 authors,,OpenAlex: all 3 authors match in order,"CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,year,OK,2016,,OpenAlex,"CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,booktitle,OK,Proc. 30th AAAI Conf. on Artificial Intelligence,,"OpenAlex: ""Proceedings of the AAAI Conference on Artificial Intelligence""","CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,volume,ADD,,30,OpenAlex,"CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,number,ADD,,1,OpenAlex,"CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,pages,UNCHECKED,2058--2065,,no trusted record carries this field,"CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,publisher,OPTIONAL,,Association for the Advancement of Artificial Intelligence,OpenAlex has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+sun2016coral,REVIEW,ENTRYTYPE,REVIEW,inproceedings,,"CrossRef classifies this as ""journal-article""","CrossRef,OpenAlex,doi.org"
+ganin2016dann,REVIEW,doi,REVIEW,,,"no DOI in entry, and the search could NOT run (this venue may genuinely have none)","CrossRef,OpenAlex"
+ganin2016dann,REVIEW,title,OK,Domain-Adversarial Training of Neural Networks,,CrossRef sim=1.000,"CrossRef,OpenAlex"
+ganin2016dann,REVIEW,author,UNCHECKED,8 authors,,no author list in any identity-confirmed record,"CrossRef,OpenAlex"
+ganin2016dann,REVIEW,year,UNCHECKED,2016,,no year in any trusted record,"CrossRef,OpenAlex"
+ganin2016dann,REVIEW,journal,UNCHECKED,Journal of Machine Learning Research,,no container title in any trusted record,"CrossRef,OpenAlex"
+ganin2016dann,REVIEW,volume,UNCHECKED,17,,no trusted record carries this field,"CrossRef,OpenAlex"
+ganin2016dann,REVIEW,number,UNCHECKED,59,,no trusted record carries this field,"CrossRef,OpenAlex"
+ganin2016dann,REVIEW,pages,UNCHECKED,1--35,,no trusted record carries this field,"CrossRef,OpenAlex"
+ganin2016dann,REVIEW,ENTRYTYPE,REVIEW,article,,"CrossRef classifies this as ""book-chapter""","CrossRef,OpenAlex"
+ganin2016dann,REVIEW,url,UNCHECKED,https://jmlr.org/papers/v17/15-239.html,,CHECK_URLS is off,"CrossRef,OpenAlex"
+nadeau2003inference,REVIEW,doi,OK,10.1023/A:1024068626366,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,title,OK,Inference for the Generalization Error,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,author,OK,2 authors,,CrossRef: all 2 authors match in order,"CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,year,OK,2003,,CrossRef,"CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,journal,OK,Machine Learning,,"CrossRef: ""Machine Learning""","CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,volume,OK,52,,CrossRef,"CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,number,OK,3,,CrossRef,"CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,pages,OK,239--281,,CrossRef,"CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,publisher,OPTIONAL,,Springer Science and Business Media LLC,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+nadeau2003inference,REVIEW,issn,OPTIONAL,,0885-6125,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+etsi_e2gap,UNVERIFIED,_record,NOT_FOUND,,,entry could NOT be checked - registries unreachable,
+breiman2001random,REVIEW,_title,REVIEW,Random Forests,,title is too short to identify this work by title alone; verified by identifier only. Same-title candidates found: OpenAlex: 10.1023/a:1010933404324 (2001); OpenAlex: 10.29172/7c2a6982-6d72-4cd8-bba6-2fccb06a7011 (2024),"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,doi,OK,10.1023/A:1010933404324,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,title,OK,Random Forests,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,author,OK,1 authors,,CrossRef: all 1 authors match in order,"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,year,OK,2001,,CrossRef,"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,journal,OK,Machine Learning,,"CrossRef: ""Machine Learning""","CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,volume,OK,45,,CrossRef,"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,number,OK,1,,CrossRef,"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,pages,OK,5--32,,CrossRef,"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,publisher,OPTIONAL,,Springer Science and Business Media LLC,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+breiman2001random,REVIEW,issn,OPTIONAL,,0885-6125,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+chen2016xgboost,REVIEW,doi,OK,10.1145/2939672.2939785,,resolves on CrossRef+OpenAlex+doi.org,OpenAlex
+chen2016xgboost,REVIEW,title,OK,XGBoost: A Scalable Tree Boosting System,,OpenAlex sim=1.000,OpenAlex
+chen2016xgboost,REVIEW,author,OK,2 authors,,OpenAlex: all 2 authors match in order,OpenAlex
+chen2016xgboost,REVIEW,year,OK,2016,,OpenAlex,OpenAlex
+chen2016xgboost,REVIEW,booktitle,OK,Proc. 22nd ACM SIGKDD Int. Conf. on Knowledge Discovery and Data Mining,,"OpenAlex: ""ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)""",OpenAlex
+chen2016xgboost,REVIEW,pages,OK,785--794,,OpenAlex,OpenAlex
+chen2016xgboost,REVIEW,publisher,OPTIONAL,,Association for Computing Machinery,OpenAlex has this; most styles do not require it,OpenAlex
+pedregosa2011scikit,REVIEW,doi,REVIEW,,,"no DOI in entry, and the search could NOT run (this venue may genuinely have none)",OpenAlex
+pedregosa2011scikit,REVIEW,title,OK,Scikit-learn: Machine Learning in Python,,OpenAlex sim=1.000,OpenAlex
+pedregosa2011scikit,REVIEW,author,UNCHECKED,16 authors,,no author list in any identity-confirmed record,OpenAlex
+pedregosa2011scikit,REVIEW,year,UNCHECKED,2011,,no year in any trusted record,OpenAlex
+pedregosa2011scikit,REVIEW,journal,UNCHECKED,Journal of Machine Learning Research,,no container title in any trusted record,OpenAlex
+pedregosa2011scikit,REVIEW,volume,UNCHECKED,12,,no trusted record carries this field,OpenAlex
+pedregosa2011scikit,REVIEW,number,UNCHECKED,85,,no trusted record carries this field,OpenAlex
+pedregosa2011scikit,REVIEW,pages,UNCHECKED,2825--2830,,no trusted record carries this field,OpenAlex
+pedregosa2011scikit,REVIEW,ENTRYTYPE,REVIEW,article,,"OpenAlex classifies this as ""preprint""",OpenAlex
+pedregosa2011scikit,REVIEW,url,UNCHECKED,https://jmlr.org/papers/v12/pedregosa11a.html,,CHECK_URLS is off,OpenAlex
+field2007bootstrapping,REVIEW,_title,REVIEW,Bootstrapping Clustered Data,,title is too short to identify this work by title alone; verified by identifier only. Same-title candidates found: OpenAlex: 10.1111/j.1467-9868.2007.00593.x (2007); CrossRef: 10.1111/j.1467-9868.2007.00593.x (2007),"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,doi,OK,10.1111/j.1467-9868.2007.00593.x,,resolves on CrossRef+OpenAlex+doi.org,"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,title,OK,Bootstrapping Clustered Data,,CrossRef sim=1.000,"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,author,OK,2 authors,,CrossRef: all 2 authors match in order,"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,year,OK,2007,,CrossRef,"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,journal,OK,Journal of the Royal Statistical Society: Series B (Statistical Methodology),,"CrossRef: ""Journal of the Royal Statistical Society Series B: Statistical Methodology""","CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,volume,OK,69,,CrossRef,"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,number,OK,3,,CrossRef,"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,pages,OK,369--390,,CrossRef,"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,publisher,OPTIONAL,,Oxford University Press (OUP),CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+field2007bootstrapping,REVIEW,issn,OPTIONAL,,1369-7412,CrossRef has this; most styles do not require it,"CrossRef,OpenAlex,doi.org"
+holm1979simple,REVIEW,doi,ADD,,10.2307/4615733,found via OpenAlex,OpenAlex
+holm1979simple,REVIEW,title,OK,A Simple Sequentially Rejective Multiple Test Procedure,,OpenAlex sim=1.000,OpenAlex
+holm1979simple,REVIEW,author,OK,1 authors,,OpenAlex: all 1 authors match in order,OpenAlex
+holm1979simple,REVIEW,year,OK,1979,,OpenAlex,OpenAlex
+holm1979simple,REVIEW,journal,OK,Scandinavian Journal of Statistics,,"OpenAlex: ""Scandinavian Journal of Statistics""",OpenAlex
+holm1979simple,REVIEW,volume,OK,6,,OpenAlex,OpenAlex
+holm1979simple,REVIEW,number,UNCHECKED,2,,no trusted record carries this field,OpenAlex
+holm1979simple,REVIEW,pages,OK,65--70,,OpenAlex,OpenAlex
+holm1979simple,REVIEW,publisher,OPTIONAL,,Wiley,OpenAlex has this; most styles do not require it,OpenAlex
+holm1979simple,REVIEW,issn,OPTIONAL,,0303-6898,OpenAlex has this; most styles do not require it,OpenAlex
+jin2013softcell,REVIEW,doi,OK,10.1145/2535372.2535377,,resolves on CrossRef+OpenAlex+doi.org,OpenAlex
+jin2013softcell,REVIEW,title,OK,SoftCell: Scalable and Flexible Cellular Core Network Architecture,,OpenAlex sim=1.000,OpenAlex
+jin2013softcell,REVIEW,author,OK,4 authors,,OpenAlex: all 4 authors match in order,OpenAlex
+jin2013softcell,REVIEW,year,OK,2013,,OpenAlex,OpenAlex
+jin2013softcell,REVIEW,booktitle,OK,Proc. 9th ACM Conf. on Emerging Networking Experiments and Technologies (CoNEXT),,"OpenAlex: ""ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)""",OpenAlex
+jin2013softcell,REVIEW,pages,OK,163--174,,OpenAlex,OpenAlex
+jin2013softcell,REVIEW,publisher,OPTIONAL,,Association for Computing Machinery,OpenAlex has this; most styles do not require it,OpenAlex
